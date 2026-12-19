@@ -12,16 +12,18 @@ Por ahora la descarga se publica en Discord:
 
 La ventana nativa consulta:
 
-`https://raw.githubusercontent.com/NexifyVe/StreamNexUpdates/main/updates.json`
+`https://github.com/NexifyVe/StreamNexUpdates/raw/refs/heads/main/updates.json`
+
+Se usa esa ruta de GitHub porque sirve el archivo al instante; `raw.githubusercontent.com` mantiene una caché de hasta 5 minutos.
 
 `updates.json` contiene la última versión publicada y el botón de descarga:
 
 ```json
 {
-  "version": "1.0.88",
+  "version": "1.0.89",
   "active": true,
-  "title": "Nueva versión disponible",
-  "notes": "Stickers SVG nativos, iconos para actualizar perfiles y sección Metas y tasas.",
+  "title": "StreamNex 1.0.89 disponible",
+  "notes": "Feed de actualizaciones nativo y meta de seguidores re-anclada al total real de TikTok en cada arranque.",
   "downloadLabel": "Descargar actualización",
   "downloadUrl": "https://discord.gg/dj7y9k5Eyq",
   "publishedAt": "2026-12-19"
