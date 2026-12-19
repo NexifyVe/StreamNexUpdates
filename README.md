@@ -20,10 +20,10 @@ Se usa esa ruta de GitHub porque sirve el archivo al instante; `raw.githubuserco
 
 ```json
 {
-  "version": "1.0.94",
+  "version": "1.0.95",
   "active": true,
-  "title": "StreamNex 1.0.94 disponible",
-  "notes": "El navegador predeterminado de Windows se usa siempre, incluido BrowserPicker; se quitó el desvío forzado a Edge.\nEl respaldo Edge → Firefox → Chrome queda solo para cuando no hay navegador predeterminado o su arranque falla.\nMantiene la fecha de conexión en la tarjeta de TikTok y la compilación minificada x64 de 1.0.93.",
+  "title": "StreamNex 1.0.95 disponible",
+  "notes": "Resumen del directo: ahora muestra las cifras del directo en curso o, si ya terminó, del último directo guardado; «Recaudado» usa las donaciones de esa sesión y ya no la meta acumulada/persistente.\nMantiene la fecha de conexión de la tarjeta de TikTok y la compilación minificada x64 de 1.0.94.",
   "downloadLabel": "Descargar actualización",
   "downloadUrl": "https://discord.gg/dj7y9k5Eyq",
   "publishedAt": "2026-12-19"
