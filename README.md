@@ -18,7 +18,7 @@ La ventana nativa consulta:
 
 ```json
 {
-  "version": "1.0.87",
+  "version": "1.0.88",
   "active": true,
   "title": "Nueva versión disponible",
   "notes": "Stickers SVG nativos, iconos para actualizar perfiles y sección Metas y tasas.",
