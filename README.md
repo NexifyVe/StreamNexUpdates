@@ -20,10 +20,10 @@ Se usa esa ruta de GitHub porque sirve el archivo al instante; `raw.githubuserco
 
 ```json
 {
-  "version": "1.0.89",
+  "version": "1.0.90",
   "active": true,
-  "title": "StreamNex 1.0.89 disponible",
-  "notes": "Feed de actualizaciones nativo y meta de seguidores re-anclada al total real de TikTok en cada arranque.",
+  "title": "StreamNex 1.0.90 disponible",
+  "notes": "Ventana propia de Apoyo, Discord actualizado, enlaces WebView arreglados, Moka tester principal y botón Buscar actualizaciones.",
   "downloadLabel": "Descargar actualización",
   "downloadUrl": "https://discord.gg/dj7y9k5Eyq",
   "publishedAt": "2026-12-19"
