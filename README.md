@@ -20,10 +20,10 @@ Se usa esa ruta de GitHub porque sirve el archivo al instante; `raw.githubuserco
 
 ```json
 {
-  "version": "1.0.91",
+  "version": "1.0.92",
   "active": true,
-  "title": "StreamNex 1.0.91 disponible",
-  "notes": "• Actualizaciones: descripción visible, texto clickeable y botón «Ver cambios».\n• Aviso «sin actualizaciones» con ventana estilo StreamNex.\n• «Ver términos y condiciones» abre una ventana aparte.\n• Enlaces WebView corregidos; Firefox/Edge/Chrome directo, sin BrowserPicker.exe.\n• Incluye la ventana propia de Apoyo y a Moka como tester principal.",
+  "title": "StreamNex 1.0.92 disponible",
+  "notes": "Actualizaciones: el banner solo muestra la versión; pulsa «Ver detalles» o pasa el cursor por «Descargar actualización» para ver las novedades.\nAviso «sin actualizaciones» con ventana estilo StreamNex.\n«Ver términos y condiciones» abre una ventana aparte.\nEnlaces de la WebView abiertos con el navegador predeterminado de Windows; corregido el error de BrowserPicker.\nIncluye la ventana propia de Apoyo y a Moka como tester principal.",
   "downloadLabel": "Descargar actualización",
   "downloadUrl": "https://discord.gg/dj7y9k5Eyq",
   "publishedAt": "2026-12-19"
