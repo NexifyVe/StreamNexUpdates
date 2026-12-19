@@ -20,10 +20,10 @@ Se usa esa ruta de GitHub porque sirve el archivo al instante; `raw.githubuserco
 
 ```json
 {
-  "version": "1.0.92",
+  "version": "1.0.93",
   "active": true,
-  "title": "StreamNex 1.0.92 disponible",
-  "notes": "Actualizaciones: el banner solo muestra la versión; pulsa «Ver detalles» o pasa el cursor por «Descargar actualización» para ver las novedades.\nAviso «sin actualizaciones» con ventana estilo StreamNex.\n«Ver términos y condiciones» abre una ventana aparte.\nEnlaces de la WebView abiertos con el navegador predeterminado de Windows; corregido el error de BrowserPicker.\nIncluye la ventana propia de Apoyo y a Moka como tester principal.",
+  "title": "StreamNex 1.0.93 disponible",
+  "notes": "Tarjeta de TikTok: ahora muestra «Conectada el …» igual que Twitch, Kick y YouTube.\nEnlaces: al iniciar el panel se comprueba el navegador predeterminado; si BrowserPicker falla se usa Edge y, si no está, Firefox o Chrome.\nIncluye los cambios de 1.0.92: banner con «Ver detalles» y tooltip, aviso de actualizaciones con ventana propia, Términos en ventana aparte, Apoyo propio y Moka como tester principal.\nCompilación minificada.",
   "downloadLabel": "Descargar actualización",
   "downloadUrl": "https://discord.gg/dj7y9k5Eyq",
   "publishedAt": "2026-12-19"
@@ -40,3 +40,4 @@ La app muestra el botón solo si `version` es mayor que la versión instalada.
 4. Cuando exista la página web, sustituye `downloadUrl` por su dirección. El resto no cambia.
 
 No uses enlaces directos `cdn.discordapp.com/attachments/...`: los adjuntos de Discord caducan. Usa el enlace del mensaje o del canal, o la página web.
+
