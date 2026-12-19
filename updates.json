@@ -1,8 +1,8 @@
 {
-  "version": "1.0.93",
+  "version": "1.0.94",
   "active": true,
-  "title": "StreamNex 1.0.93 disponible",
-  "notes": "Tarjeta de TikTok: ahora muestra «Conectada el …» igual que Twitch, Kick y YouTube.\nEnlaces: al iniciar el panel se comprueba el navegador predeterminado; si BrowserPicker falla se usa Edge y, si no está, Firefox o Chrome.\nIncluye los cambios de 1.0.92: banner con «Ver detalles» y tooltip, aviso de actualizaciones con ventana propia, Términos en ventana aparte, Apoyo propio y Moka como tester principal.\nCompilación minificada.",
+  "title": "StreamNex 1.0.94 disponible",
+  "notes": "El navegador predeterminado de Windows se usa siempre, incluido BrowserPicker; se quitó el desvío forzado a Edge.\nEl respaldo Edge → Firefox → Chrome queda solo para cuando no hay navegador predeterminado o su arranque falla.\nMantiene la fecha de conexión en la tarjeta de TikTok y la compilación minificada x64 de 1.0.93.",
   "downloadLabel": "Descargar actualización",
   "downloadUrl": "https://discord.gg/dj7y9k5Eyq",
   "publishedAt": "2026-12-19"
