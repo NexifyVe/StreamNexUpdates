@@ -1,8 +1,8 @@
 {
-  "version": "1.0.87",
+  "version": "1.0.88",
   "active": true,
-  "title": "Nueva versión disponible",
-  "notes": "Stickers SVG nativos, iconos para actualizar perfiles y sección Metas y tasas.",
+  "title": "StreamNex 1.0.88 disponible",
+  "notes": "Feed de actualizaciones nativo, meta de seguidores sincronizada al arrancar y «Directo de TikTok» más limpio.",
   "downloadLabel": "Descargar actualización",
   "downloadUrl": "https://discord.gg/dj7y9k5Eyq",
   "publishedAt": "2026-12-19"
