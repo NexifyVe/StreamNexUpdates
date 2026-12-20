@@ -1,8 +1,8 @@
 {
-  "version": "1.0.95",
+  "version": "1.0.96",
   "active": true,
-  "title": "StreamNex 1.0.95 disponible",
-  "notes": "Resumen del directo: ahora muestra las cifras del directo en curso o, si ya terminó, del último directo guardado; «Recaudado» usa las donaciones de esa sesión y ya no la meta acumulada/persistente.\nMantiene la fecha de conexión de la tarjeta de TikTok y la compilación minificada x64 de 1.0.94.",
+  "title": "StreamNex 1.0.96 disponible",
+  "notes": "Vista previa de overlays: «Probar» ahora espera a que la vista previa confirme que ya conectó y muestra la prueba al instante. En Regalos grandes la prueba ya no queda oculta detrás de la muestra automática (María · León · 9,5 s): se cancela solo esa muestra del panel y aparece la prueba real; OBS no cambia. La muestra automática tampoco tapa una prueba recién lanzada.",
   "downloadLabel": "Descargar actualización",
   "downloadUrl": "https://discord.gg/dj7y9k5Eyq",
   "publishedAt": "2026-12-19"
