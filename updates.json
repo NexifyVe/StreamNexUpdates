@@ -1,9 +1,9 @@
 {
-  "version": "1.0.96",
+  "version": "1.0.111",
   "active": true,
-  "title": "StreamNex 1.0.96 disponible",
-  "notes": "Vista previa de overlays: «Probar» ahora espera a que la vista previa confirme que ya conectó y muestra la prueba al instante. En Regalos grandes la prueba ya no queda oculta detrás de la muestra automática (María · León · 9,5 s): se cancela solo esa muestra del panel y aparece la prueba real; OBS no cambia. La muestra automática tampoco tapa una prueba recién lanzada.",
+  "title": "StreamNex 1.0.111 disponible",
+  "notes": "Actualización acumulada desde la 1.0.96.\n\nVOZ (TTS)\n• Si Edge falla, el mismo mensaje se lee con la voz de respaldo (Windows/SAPI5 o Piper), con aviso en el feed y en el overlay. StreamNex sigue probando Edge en segundo plano y vuelve solo al recuperarse.\n• Adiós al audio duplicado. La cola admite hasta 20 chats pendientes y 40 en cola.\n\nTIKTOK LIVE\n• Reconexión corregida: una conexión vieja ya no tumba la actual; espera máxima, reintentos con variación y pausas inteligentes por límite de conexiones, bloqueos, sesión rechazada o DEVICE_BLOCKED.\n• Likes sincronizados con el total oficial de TikTok.\n• Diagnóstico local en Sistema: intentos, cortes, pausas, cuenta atrás y hasta 300 eventos en un cajón con scroll.\n\nINTERFAZ NATIVA\n• Pantalla principal más limpia: acción principal de conexión, barra con overlay, controles TTS y Configuración avanzada, y menú Más acciones agrupado por tarea. Donar vuelve en dorado a la cabecera.\n• El monitor muestra el nombre de cada cuenta conectada; los estados siguen en los chips de color.\n• Feed vacío nuevo, bienvenida con indicador de pasos, aviso de Términos propio y botones con contorno. La vista previa de overlays muestra «Probar» al instante.\n\nHORARIO, PERFIL E INSTALADOR\n• Horas en AM/PM o 24 h según tu PC, en la web y en la nativa; tooltip de eventos legible.\n• Actualizar perfil en la WebView actualiza también la ventana nativa.\n• MSI en español, licencia real de StreamNex y sin botones Imprimir ni Atrás: aceptar términos e instalar.\n• Configuración abre sin mini-ventana de arranque y ambas ventanas comparten un icono con selector en la barra de tareas.\n• StreamNex es gratuito y donar por Ko-fi es opcional.\n\nDescárgala desde el Discord: https://discord.gg/dj7y9k5Eyq",
   "downloadLabel": "Descargar actualización",
   "downloadUrl": "https://discord.gg/dj7y9k5Eyq",
-  "publishedAt": "2026-12-19"
+  "publishedAt": "2026-12-21"
 }
